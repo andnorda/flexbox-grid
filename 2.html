@@ -2,18 +2,28 @@
 <link rel="stylesheet" href="./slide.css" />
 
 <style>
-  .awesome {
-    text-align: start;
-    font-size: 2rem;
-    border: 0.1em solid black;
-    padding: 0.2em;
-    width: 3.2em;
-    text-transform: uppercase;
-    /* overflow: hidden; */
-    /* text-overflow: ellipsis; */
+  html {
+    font-family: Arial;
+  }
+
+  img {
+    width: 100%;
+  }
+
+  .meme {
+    display: grid;
+    grid-template-columns: 5em 7em;
+    align-items: center;
+    text-align: center;
+    font-size: 3em;
   }
 </style>
 
-<div class="awesome">CSS is awesome</div>
+<div class="meme">
+  <img src="./no.png" />
+  <div>Vibe coding</div>
+  <img src="./yes.png" />
+  <div>Agentic engineering</div>
+</div>
 
 <script type="module" src="./slide.js"></script>
