@@ -11,7 +11,8 @@
       padding: 0.2em;
       font-size: 1.75rem;
       color: var(--color);
-      box-shadow: color-mix(in srgb, var(--color) 30%, transparent) 0 20px 25px -5px,
+      box-shadow:
+        color-mix(in srgb, var(--color) 30%, transparent) 0 20px 25px -5px,
         color-mix(in srgb, var(--color) 30%, transparent) 0 8px 10px -6px;
       background: linear-gradient(
         to bottom right,
@@ -36,9 +37,21 @@
   }
 
   .flexbox {
+    display: flex;
+    gap: 2rem;
+
+    > * {
+      flex-grow: 1;
+      flex-basis: 0;
+      min-width: 0;
+    }
   }
 
   .grid {
+    display: grid;
+    gap: 2rem;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
   }
 </style>
 
@@ -88,7 +101,7 @@
       ></path>
     </svg>
     <div>
-      <h3>Automatisering</h3>
+      <h3>Automat&shy;isering</h3>
       <p>
         Du sier hva du trenger, så setter Nais opp infrastrukturen automatisk.
       </p>

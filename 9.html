@@ -11,7 +11,8 @@
       padding: 0.2em;
       font-size: 1.75rem;
       color: var(--color);
-      box-shadow: color-mix(in srgb, var(--color) 30%, transparent) 0 20px 25px -5px,
+      box-shadow:
+        color-mix(in srgb, var(--color) 30%, transparent) 0 20px 25px -5px,
         color-mix(in srgb, var(--color) 30%, transparent) 0 8px 10px -6px;
       background: linear-gradient(
         to bottom right,
@@ -30,9 +31,18 @@
   }
 
   .flexbox {
+    display: flex;
+    gap: 1rem;
+
+    > :first-child {
+      flex-shrink: 0;
+    }
   }
 
   .grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: auto 1fr;
   }
 </style>
 

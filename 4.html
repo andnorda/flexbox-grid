@@ -3,13 +3,24 @@
 <style>
   .flexbox > *,
   .grid > * {
-    border: 2px solid papayawhip;
+    border: 5px solid hotpink;
   }
 
   .flexbox {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+
+    > * {
+      flex-grow: 1;
+      flex-basis: 200px;
+    }
   }
 
   .grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   }
 </style>
 
